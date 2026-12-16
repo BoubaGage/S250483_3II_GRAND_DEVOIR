@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+
 import '../widgets/boutique_app_bar.dart';
 import 'catalogue_page.dart';
 

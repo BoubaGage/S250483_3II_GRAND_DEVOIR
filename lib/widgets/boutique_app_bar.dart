@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import '../pages/apropos_page.dart';
+import '../screens/apropos_page.dart';
 
 class BoutiqueAppBar extends StatelessWidget implements PreferredSizeWidget {
   final String title;
